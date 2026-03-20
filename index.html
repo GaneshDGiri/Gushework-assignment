@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gushwork Assignment - Full Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <div class="logo">BrandLogo</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop" class="active">Shop</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search products...">
+                    <span>🔍</span>
+                </div>
+                <div class="cart-icon" id="cartToggle">
+                    <span>🛒</span>
+                    <span id="cartCount" class="cart-badge">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="page-section home-hero">
+            <div class="hero-overlay">
+                <div class="container hero-content">
+                    <p class="hero-subtitle">Est. 1923 / Premium Leather Goods</p>
+                    <h1 class="hero-title">Timeless Design<br>Built for a Lifetime</h1>
+                    <p class="hero-description">Discover curated collections where vintage craft meets modern utility.</p>
+                    <button class="btn btn-outline" id="goto-shop">Explore Collection</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="shop" class="page-section active">
+            <div class="container product-grid searchable-product" data-title="Artisan Leather Messenger Bag">
+                
+                <div class="carousel-container">
+                    <div class="main-image-wrapper" id="zoom-container">
+                        <img src="https://images.unsplash.com/photo-1584916201218-f4242ceb4809?q=80&w=800&auto=format&fit=crop" alt="Main Product Image" id="featured-image">
+                    </div>
+                    
+                    <div class="thumbnails">
+                        <img src="https://images.unsplash.com/photo-1584916201218-f4242ceb4809?q=80&w=150&auto=format&fit=crop" alt="Thumb 1" class="thumb active">
+                        <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?q=80&w=150&auto=format&fit=crop" alt="Thumb 2" class="thumb">
+                        <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?q=80&w=150&auto=format&fit=crop" alt="Thumb 3" class="thumb">
+                        <img src="https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?q=80&w=150&auto=format&fit=crop" alt="Thumb 4" class="thumb">
+                    </div>
+                </div>
+
+                <div class="product-details">
+                    <p class="breadcrumbs">Home / Shop / Bags</p>
+                    <h2>Artisan Leather Messenger Bag</h2>
+                    <p class="price">$199.00</p>
+                    <p class="description">Crafted from premium full-grain leather, this messenger bag is designed for the modern professional.</p>
+                    <button class="btn add-to-cart-btn" data-id="1" data-title="Artisan Leather Messenger Bag" data-price="199.00" data-img="https://images.unsplash.com/photo-1584916201218-f4242ceb4809?q=80&w=150&auto=format&fit=crop">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="container catalog-section">
+                <h3 style="margin-bottom: 20px; font-size: 1.8rem;">More Products</h3>
+                <div class="catalog-grid" id="catalogGrid">
+                    <div class="catalog-card searchable-product" data-title="Minimalist Backpack">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=400&auto=format&fit=crop" alt="Backpack">
+                        <h4>Minimalist Backpack</h4>
+                        <p class="price">$120.00</p>
+                        <button class="btn btn-sm add-to-cart-btn" data-id="2" data-title="Minimalist Backpack" data-price="120.00" data-img="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=150&auto=format&fit=crop">Add to Cart</button>
+                    </div>
+                    <div class="catalog-card searchable-product" data-title="Classic Leather Wallet">
+                        <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?q=80&w=400&auto=format&fit=crop" alt="Wallet">
+                        <h4>Classic Leather Wallet</h4>
+                        <p class="price">$45.00</p>
+                        <button class="btn btn-sm add-to-cart-btn" data-id="3" data-title="Classic Leather Wallet" data-price="45.00" data-img="https://images.unsplash.com/photo-1627123424574-724758594e93?q=80&w=150&auto=format&fit=crop">Add to Cart</button>
+                    </div>
+                    <div class="catalog-card searchable-product" data-title="Canvas Tote Bag">
+                        <img src="https://images.unsplash.com/photo-1622560480654-d96214fdc887?q=80&w=400&auto=format&fit=crop" alt="Tote">
+                        <h4>Canvas Tote Bag</h4>
+                        <p class="price">$65.00</p>
+                        <button class="btn btn-sm add-to-cart-btn" data-id="4" data-title="Canvas Tote Bag" data-price="65.00" data-img="https://images.unsplash.com/photo-1622560480654-d96214fdc887?q=80&w=150&auto=format&fit=crop">Add to Cart</button>
+                    </div>
+                </div>
+                <p id="noResultsMsg" style="display: none; color: red;">No products found matching your search.</p>
+            </div>
+            
+            <div style="height: 10vh; background: #fafafa; margin-top: 50px;"></div>
+        </section>
+
+        <section id="about" class="page-section about-hero">
+            <div class="hero-overlay overlay-light">
+                <div class="container hero-content text-dark">
+                    <p class="hero-subtitle">Our Heritage</p>
+                    <h1 class="hero-title">Crafting the Future<br>of Utility</h1>
+                    <p class="hero-description">Founded by designers obsessed with utility, we focus on sourcing the finest materials to build goods that tell a story.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="closeCart" class="close-btn">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer">
+            <p class="empty-cart-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <h3>Total:</h3>
+                <h3 id="cartTotalAmount">$0.00</h3>
+            </div>
+            <button class="btn" style="width: 100%;">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
